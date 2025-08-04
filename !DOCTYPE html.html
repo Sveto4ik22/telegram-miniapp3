@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+  <style>
+    #login-form {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to the website!</h1>
+  <button onclick="showStart()">Start</button>
+  
+  <div id="login-form">
+    <h2>Login</h2>
+    <form>
+      <label>Username:</label>
+      <input type="text" id="username" name="username"><br><br>
+      <label>Password:</label>
+      <input type="password" id="password" name="password"><br><br>
+      <button onclick="login()">Login</button>
+    </form>
+  </div>
+  
+  <script>
+    function showStart() {
+      document.getElementById("login-form").style.display = "block";
+    }
+    function login() {
+      var username = document.getElementById("username").value;
+      var password = document.getElementById("password").value;
+      // Add login logic here
+      alert("Logged in as " + username);
+    }
+  </script>
+</body>
+</html>
